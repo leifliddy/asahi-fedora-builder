@@ -20,13 +20,12 @@ curl https://leifliddy.com/fedora.sh | sh
 #### Notes
 
 - The ```qemu-user-static``` package is needed if building the image on a ```non-aarch64``` system
-- This project is based on `mkosi v22`
+- This project is based on `mkosi v26`
   https://src.fedoraproject.org/rpms/mkosi/  
-  I wasn't able to build this image on higher versions of mkosi.  
-  If someone is able to figure it out -- please contact me and/or submit a PR.
-
+  However....```mkosi``` is updated so quickly that it's difficult to keep up at times (I have several projects based on ```mkosi```)
+  I'll strive to keep things updated to the latest version supported in Fedora
   If needed, you can always install a specific version via pip
-  `python3 -m pip install --user git+https://github.com/systemd/mkosi.git@v22`
+  `python3 -m pip install --user git+https://github.com/systemd/mkosi.git@v26`
 
 ### Notes
 
