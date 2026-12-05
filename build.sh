@@ -1,6 +1,7 @@
 #!/bin/bash
 
 set -e
+set -x
 
 mkosi_output='mkosi.output'
 mkosi_rootfs="$mkosi_output/image"
@@ -19,7 +20,7 @@ BTRFS_UUID=$(uuidgen)
 
 # the kernel is installed in root.img (boot.img is affected as well) after they've been created
 # PADDING is the size in MB to expand boot.img and root.img by to account for things like that
-BOOT_PADDING=216
+BOOT_PADDING=230
 ROOT_PADDING=400
 
 # public dns server addr -- will be used when chrooting into the rootfs and running dnf
@@ -85,7 +86,7 @@ rootfs_operations() {
 
     arch-chroot $mkosi_rootfs dnf download update-m1n1
 
-    arch-chroot $mkosi_rootfs rpm -ivh --justdb update-m1n1*.noarch.rpm
+    arch-chroot $mkosi_rootfs rpm -ivh --justdb update-m1n1*.noarch.rpm || true
 
     arch-chroot $mkosi_rootfs dnf install -y asahi-platform-metapackage kernel-16k kernel-16k-modules-extra
 
