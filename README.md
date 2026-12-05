@@ -23,6 +23,7 @@ curl https://leifliddy.com/fedora.sh | sh
 - This project is based on `mkosi v26`
   https://src.fedoraproject.org/rpms/mkosi/  
   However....```mkosi``` is updated so quickly that it's difficult to keep up at times (I have several projects based on ```mkosi```)
+  <br/>
   I'll strive to keep things updated to the latest version supported in Fedora
   <br/>
   If needed, you can always install a specific version via pip
