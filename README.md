@@ -27,6 +27,7 @@ curl https://leifliddy.com/fedora.sh | sh
   I'll strive to keep things updated to the latest version supported in Fedora
   <br/>
   If needed, you can always install a specific version via pip
+  <br/>
   `python3 -m pip install --user git+https://github.com/systemd/mkosi.git@v26`
 
 ### Notes
